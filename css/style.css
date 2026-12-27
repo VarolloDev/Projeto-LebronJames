@@ -598,6 +598,12 @@ main {
     pointer-events: none;
 }
 
+.hero-media picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
 .hero-media img {
     width: 100%;
     height: 100%;
@@ -1860,6 +1866,12 @@ main {
     aspect-ratio: 4 / 3.5;
     overflow: hidden;
     background: #1a1226;
+}
+
+.profile-photo picture {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
 
 .profile-photo img {
@@ -3651,6 +3663,10 @@ main {
 
     .hero-media {
         inset: 0;
+    }
+
+    .hero-media picture {
+        display: block;
     }
 
     .hero-media img {

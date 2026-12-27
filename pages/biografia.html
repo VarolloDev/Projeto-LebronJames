@@ -9,6 +9,7 @@
         content="Conheça a história de LeBron James, sua infância, carreira, conquistas e legado dentro e fora das quadras.">
     <meta name="author" content="Samuel Varollo">
     <meta name="theme-color" content="#07060c">
+    <meta name="color-scheme" content="dark">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:title" content="Quem é LeBron James | Biografia">
@@ -17,8 +18,9 @@
     <link rel="icon" href="../img/lebron.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" type="image/webp" href="../img/lebron.webp" media="(min-width: 901px)">
     <link
-        href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
     <script>document.documentElement.classList.add('js');</script>
@@ -32,7 +34,7 @@
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="../index.html" aria-label="LeBron James — página inicial">
-                <img class="brand-logo" src="../img/logo.webp" alt="" width="57" height="32">
+                <img class="brand-logo" src="../img/logo.webp" alt="" width="57" height="32" decoding="async">
                 <span class="brand-text"><b>LeBron James</b><small>King · 23</small></span>
             </a>
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
@@ -69,7 +71,8 @@
                 </p>
             </div>
             <div class="hero-figure" aria-hidden="true">
-                <img src="../img/lebron.webp" alt="" width="375" height="666">
+                <img src="../img/lebron.webp" alt="" width="375" height="666" fetchpriority="high"
+                    decoding="async">
                 <div class="figure-chip figure-chip--tl">
                     <strong>#23</strong>
                     <span>24ª temporada · 2026-27</span>
@@ -119,9 +122,17 @@
                 <aside class="bio-aside" aria-label="Ficha do atleta">
                     <div class="profile-card" data-reveal style="--reveal-delay:120ms">
                         <div class="profile-photo">
-                            <img src="../img/lebron-james.webp"
-                                alt="LeBron James com a camisa 6 do Los Angeles Lakers segurando a bola" width="800"
-                                height="927" loading="lazy" decoding="async">
+                            <picture>
+                                <source type="image/avif"
+                                    srcset="../img/lebron-james-480.avif 480w, ../img/lebron-james.avif 800w"
+                                    sizes="(max-width: 980px) 92vw, 360px">
+                                <source type="image/webp"
+                                    srcset="../img/lebron-james-480.webp 480w, ../img/lebron-james.webp 800w"
+                                    sizes="(max-width: 980px) 92vw, 360px">
+                                <img src="../img/lebron-james.webp"
+                                    alt="LeBron James com a camisa 6 do Los Angeles Lakers segurando a bola" width="800"
+                                    height="927" loading="lazy" decoding="async">
+                            </picture>
                         </div>
                         <div class="profile-head">
                             <h3>LeBron James</h3>
@@ -274,7 +285,7 @@
         <div class="container footer-main">
             <div class="footer-brand">
                 <a class="brand" href="../index.html" aria-label="LeBron James — página inicial">
-                    <img class="brand-logo" src="../img/logo.webp" alt="" width="57" height="32" loading="lazy">
+                    <img class="brand-logo" src="../img/logo.webp" alt="" width="57" height="32" loading="lazy" decoding="async">
                     <span class="brand-text"><b>LeBron James</b><small>King · 23</small></span>
                 </a>
                 <p class="footer-about">
