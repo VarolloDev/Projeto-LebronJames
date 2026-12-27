@@ -1,215 +1,324 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quem é LeBron James | Biografia</title>
     <meta name="description"
         content="Conheça a história de LeBron James, sua infância, carreira, conquistas e legado dentro e fora das quadras.">
-    <link rel="shortcut icon"
-        href="../img/lebron.ico"
-        type="image/x-icon">
-    <link rel="preconnect"
-        href="https://fonts.googleapis.com">
-    <link rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    <meta name="author" content="Samuel Varollo">
+    <meta name="theme-color" content="#07060c">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Quem é LeBron James | Biografia">
+    <meta property="og:description"
+        content="Superação, liderança e impacto social: a trajetória de um atleta que mudou o basquete para sempre.">
+    <link rel="icon" href="../img/lebron.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet"
-        href="../css/biografia.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+
+<body id="topo">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+
     <!-- ================= HEADER ================= -->
-    <header class="header">
-        <div class="container-header">
-            <a href="../index.html"
-                class="logo">
-                <img src="../img/Logo.png"
-                    alt="Logo LeBron James">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html" aria-label="LeBron James — página inicial">
+                <img class="brand-logo" src="../img/logo.webp" alt="" width="57" height="32">
+                <span class="brand-text"><b>LeBron James</b><small>King · 23</small></span>
             </a>
-            <nav>
-                <a href="biografia.html"
-                    class="ativo">
-                    Quem é
-                </a>
-
-                <a href="carreira.html">
-                    Carreira
-                </a>
-
-                <a href="titulos.html">
-                    Títulos
-                </a>
-
-                <a href="estatisticas.html">
-                    Estatísticas
-                </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="biografia.html" aria-current="page">Quem é</a></li>
+                    <li><a href="carreira.html">Carreira</a></li>
+                    <li><a href="titulos.html">Títulos</a></li>
+                    <li><a href="estatisticas.html">Estatísticas</a></li>
+                </ul>
             </nav>
         </div>
     </header>
 
     <!-- ================= HERO ================= -->
-    <section class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <span class="hero-tag">
-                👑 A História do Rei da NBA
-            </span>
-            <h2>
-                Quem é LeBron James?
-            </h2>
-            <p>
-                Muito além dos recordes, LeBron James construiu uma trajetória
-                marcada por superação, liderança e impacto social.
-                Conheça a história de um atleta que mudou o basquete
-                para sempre.
-            </p>
+    <section class="hero hero--page" aria-labelledby="hero-title">
+        <span class="hero-watermark hero-watermark--page" aria-hidden="true">1984</span>
+        <div class="container hero-page-grid">
+            <div class="hero-page-copy">
+                <nav class="breadcrumb" aria-label="Trilha de navegação">
+                    <a href="../index.html">Início</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">Quem é</span>
+                </nav>
+                <p class="eyebrow">A história do Rei da NBA</p>
+                <h1 class="hero-title" id="hero-title">Quem é <span class="title-gold">LeBron James?</span></h1>
+                <p class="hero-lead">
+                    Muito além dos recordes, LeBron James construiu uma trajetória marcada por superação, liderança
+                    e impacto social. Conheça a história de um atleta que mudou o basquete para sempre.
+                </p>
+            </div>
+            <div class="hero-figure" aria-hidden="true">
+                <img src="../img/lebron.webp" alt="" width="375" height="666">
+                <div class="figure-chip figure-chip--tl">
+                    <strong>#23</strong>
+                    <span>Los Angeles Lakers</span>
+                </div>
+                <div class="figure-chip figure-chip--br">
+                    <strong>2,06 m</strong>
+                    <span>Ala · 113 kg</span>
+                </div>
+            </div>
         </div>
     </section>
-    <main>
 
+    <main id="conteudo">
         <!-- ================= BIOGRAFIA ================= -->
-        <section class="biografia-section">
-            <div class="biografia-container">
-                <article class="texto">
-                    <span class="section-tag">
-                        BIOGRAFIA
-                    </span>
-                    <h2>
-                        A trajetória de uma lenda
-                    </h2>
-                    <p>
-                        LeBron Raymone James Sr. nasceu em
-                        <strong>30 de dezembro de 1984</strong>,
-                        na cidade de Akron, Ohio.
-                        Criado apenas pela mãe, Gloria James,
-                        enfrentou inúmeras dificuldades durante a infância,
-                        mas encontrou no basquete uma oportunidade
-                        de transformar sua vida.
+        <section class="section" aria-labelledby="bio-title">
+            <div class="container bio-layout">
+                <article class="panel bio-article" data-reveal>
+                    <p class="eyebrow">Biografia</p>
+                    <h2 id="bio-title">A trajetória de uma lenda</h2>
+                    <p class="bio-lead">
+                        LeBron Raymone James Sr. nasceu em <strong>30 de dezembro de 1984</strong>, na cidade de
+                        Akron, Ohio. Criado apenas pela mãe, Gloria James, enfrentou inúmeras dificuldades durante a
+                        infância, mas encontrou no basquete uma oportunidade de transformar sua vida.
                     </p>
                     <p>
-                        Seu talento chamou atenção ainda no ensino médio,
-                        quando defendia a equipe da
-                        St. Vincent–St. Mary High School.
-                        Antes mesmo de entrar na NBA,
-                        LeBron já era considerado um fenômeno
-                        do esporte americano.
+                        Seu talento chamou atenção ainda no ensino médio, quando defendia a equipe da
+                        St. Vincent–St. Mary High School. Antes mesmo de entrar na NBA, LeBron já era considerado um
+                        fenômeno do esporte americano.
                     </p>
                     <p>
-                        Em 2003 foi selecionado como a primeira escolha
-                        do Draft pelo Cleveland Cavaliers,
-                        iniciando uma das carreiras mais brilhantes
-                        da história do basquete profissional.
+                        Em 2003 foi selecionado como a primeira escolha do Draft pelo Cleveland Cavaliers, iniciando
+                        uma das carreiras mais brilhantes da história do basquete profissional.
                     </p>
                     <p>
-                        Ao longo dos anos,
-                        atuou também pelo Miami Heat
-                        e pelo Los Angeles Lakers,
-                        conquistando títulos,
-                        quebrando recordes
-                        e consolidando seu nome entre
-                        os maiores atletas de todos os tempos.
+                        Ao longo dos anos, atuou também pelo Miami Heat e pelo Los Angeles Lakers, conquistando
+                        títulos, quebrando recordes e consolidando seu nome entre os maiores atletas de todos os
+                        tempos.
                     </p>
                     <p>
-                        Fora das quadras,
-                        LeBron investe em educação,
-                        projetos sociais
-                        e oportunidades para jovens por meio da
-                        <strong>LeBron James Family Foundation</strong>,
-                        tornando-se referência também
+                        Fora das quadras, LeBron investe em educação, projetos sociais e oportunidades para jovens
+                        por meio da <strong>LeBron James Family Foundation</strong>, tornando-se referência também
                         como empresário e filantropo.
                     </p>
                 </article>
-                
-                <!-- ================= PERFIL ================= -->
-                <aside class="informacoes">
-                    <div class="perfil-card">
-                        <img src="../img/Lebron.png"
-                            alt="LeBron James">
-                        <div class="perfil-info">
-                            <h3>
-                                LeBron James
-                            </h3>
-                            <p>
-                                Los Angeles Lakers
-                            </p>
+
+                <aside class="bio-aside" aria-label="Ficha do atleta">
+                    <div class="profile-card" data-reveal style="--reveal-delay:120ms">
+                        <div class="profile-photo">
+                            <img src="../img/lebron-james.webp"
+                                alt="LeBron James com a camisa 6 do Los Angeles Lakers segurando a bola" width="800"
+                                height="927" loading="lazy" decoding="async">
                         </div>
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th>
-                                        Informação
-                                    </th>
-                                    <th>
-                                        Detalhes
-                                    </th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Nome Completo</td>
-                                    <td>LeBron Raymone James Sr.</td>
-                                </tr>
-                                <tr>
-                                    <td>Nascimento</td>
-                                    <td>30 de dezembro de 1984</td>
-                                </tr>
-                                <tr>
-                                    <td>Naturalidade</td>
-                                    <td>Akron, Ohio (EUA)</td>
-                                </tr>
-                                <tr>
-                                    <td>Altura</td>
-                                    <td>2,06 m</td>
-                                </tr>
-                                <tr>
-                                    <td>Peso</td>
-                                    <td>113 kg</td>
-                                </tr>
-                                <tr>
-                                    <td>Posição</td>
-                                    <td>Ala (Small Forward)</td>
-                                </tr>
-                                <tr>
-                                    <td>Time Atual</td>
-                                    <td>Los Angeles Lakers</td>
-                                </tr>
-                                <tr>
-                                    <td>Draft</td>
-                                    <td>1ª escolha em 2003</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                        <div class="profile-head">
+                            <h3>LeBron James</h3>
+                            <p>Los Angeles Lakers</p>
+                        </div>
+                        <dl class="facts">
+                            <div>
+                                <dt>Nome completo</dt>
+                                <dd>LeBron Raymone James Sr.</dd>
+                            </div>
+                            <div>
+                                <dt>Nascimento</dt>
+                                <dd>30 de dezembro de 1984</dd>
+                            </div>
+                            <div>
+                                <dt>Naturalidade</dt>
+                                <dd>Akron, Ohio (EUA)</dd>
+                            </div>
+                            <div>
+                                <dt>Altura</dt>
+                                <dd>2,06 m</dd>
+                            </div>
+                            <div>
+                                <dt>Peso</dt>
+                                <dd>113 kg</dd>
+                            </div>
+                            <div>
+                                <dt>Posição</dt>
+                                <dd>Ala (Small Forward)</dd>
+                            </div>
+                            <div>
+                                <dt>Time atual</dt>
+                                <dd>Los Angeles Lakers</dd>
+                            </div>
+                            <div>
+                                <dt>Draft</dt>
+                                <dd>1ª escolha em 2003</dd>
+                            </div>
+                        </dl>
+                        <div class="profile-foot">
+                            <span>Camisa</span>
+                            <strong>#23</strong>
+                        </div>
                     </div>
                 </aside>
             </div>
         </section>
 
-        <!-- ================= FRASE ================= -->
-        <section class="quote-section">
-            <div class="quote-card">
-                <span>
-                    💬 Frase Marcante
-                </span>
-                <blockquote>
-                    "Nada é dado. Tudo é conquistado com trabalho duro."
-                </blockquote>
-                <p>
-                    — LeBron James
-                </p>
+        <!-- ================= ALÉM DAS QUADRAS ================= -->
+        <section class="section section--alt" aria-labelledby="alem-title">
+            <div class="container">
+                <header class="section-head" data-reveal>
+                    <div>
+                        <p class="eyebrow">Além das quadras</p>
+                        <h2 class="section-title" id="alem-title">Um legado que vai <em>além do jogo</em></h2>
+                    </div>
+                    <p class="section-desc">
+                        O impacto de LeBron ultrapassa as linhas da quadra e alcança a educação, a filantropia e os
+                        negócios.
+                    </p>
+                </header>
+
+                <div class="feature-grid">
+                    <article class="feature-card" data-reveal>
+                        <span class="icon-box" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21l8.8-8.3a5 5 0 0 0 0-7.1Z" />
+                            </svg>
+                        </span>
+                        <h3>LeBron James Family Foundation</h3>
+                        <p>
+                            Braço filantrópico que investe em educação, apoio a famílias e oportunidades para jovens
+                            em situação de vulnerabilidade.
+                        </p>
+                    </article>
+
+                    <article class="feature-card" data-reveal style="--reveal-delay:90ms">
+                        <span class="icon-box" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m2 9 10-5 10 5-10 5L2 9Z" />
+                                <path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5" />
+                                <path d="M22 9v6" />
+                            </svg>
+                        </span>
+                        <h3>I Promise School</h3>
+                        <p>
+                            Escola pública inaugurada em 2018 em Akron, sua cidade natal, com apoio contínuo a
+                            estudantes e suas famílias.
+                        </p>
+                    </article>
+
+                    <article class="feature-card" data-reveal style="--reveal-delay:180ms">
+                        <span class="icon-box" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="7" width="18" height="13" rx="3" />
+                                <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2" />
+                                <path d="M3 12h18" />
+                            </svg>
+                        </span>
+                        <h3>Empresário e produtor</h3>
+                        <p>
+                            Investidor e fundador de iniciativas de mídia e entretenimento, ampliando sua influência
+                            para além do esporte.
+                        </p>
+                    </article>
+                </div>
             </div>
         </section>
+
+        <!-- ================= FRASE ================= -->
+        <section class="section quote-wrap" aria-labelledby="frase-title">
+            <figure class="quote-block" data-reveal>
+                <p class="eyebrow" id="frase-title">Frase marcante</p>
+                <blockquote>
+                    “Nada é dado. Tudo é conquistado com <em>trabalho duro</em>.”
+                </blockquote>
+                <figcaption>— LeBron James</figcaption>
+            </figure>
+        </section>
+
+        <!-- ================= PRÓXIMO CAPÍTULO ================= -->
+        <div class="next-wrap">
+            <div class="container">
+                <a class="next-page" href="carreira.html" data-reveal>
+                    <span>
+                        <small>Próximo capítulo</small>
+                        <strong>Carreira</strong>
+                    </span>
+                    <span class="arrow" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m13 6 6 6-6 6" />
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
     </main>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="footer">
-        <div class="container-footer">
-            <p>
-                © 2026 • Desenvolvido por
-                <strong>Samuel Varollo</strong>
-            </p>
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a class="brand" href="../index.html" aria-label="LeBron James — página inicial">
+                    <img class="brand-logo" src="../img/logo.webp" alt="" width="57" height="32" loading="lazy">
+                    <span class="brand-text"><b>LeBron James</b><small>King · 23</small></span>
+                </a>
+                <p class="footer-about">
+                    Um tributo à trajetória de um dos maiores atletas de todos os tempos: recordes, títulos e um
+                    legado que atravessa gerações.
+                </p>
+            </div>
+            <nav aria-label="Links do rodapé">
+                <p class="footer-title">Navegue</p>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="biografia.html" aria-current="page">Quem é LeBron</a></li>
+                    <li><a href="carreira.html">Carreira</a></li>
+                    <li><a href="titulos.html">Títulos</a></li>
+                    <li><a href="estatisticas.html">Estatísticas</a></li>
+                </ul>
+            </nav>
+            <div>
+                <p class="footer-title">Em números</p>
+                <ul class="footer-stats">
+                    <li><strong>42.184</strong><span>pontos na carreira</span></li>
+                    <li><strong>4×</strong><span>campeão da NBA</span></li>
+                    <li><strong>4×</strong><span>MVP da temporada</span></li>
+                    <li><strong>3×</strong><span>ouro olímpico</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span data-year>2026</span> • Desenvolvido por <strong>Samuel Varollo</strong></p>
+            <a class="to-top" href="#topo">
+                Voltar ao topo
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 19V5" />
+                    <path d="m6 11 6-6 6 6" />
+                </svg>
+            </a>
         </div>
     </footer>
+
+    <button class="fab-top" type="button" aria-label="Voltar ao topo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5" />
+            <path d="m6 11 6-6 6 6" />
+        </svg>
+    </button>
+
+    <script src="../js/main.js" defer></script>
 </body>
+
 </html>

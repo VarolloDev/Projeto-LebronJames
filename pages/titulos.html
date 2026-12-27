@@ -7,281 +7,430 @@
     <title>Títulos | LeBron James</title>
     <meta name="description"
         content="Conheça todos os títulos, prêmios individuais e conquistas de LeBron James ao longo de sua carreira na NBA e pela Seleção dos Estados Unidos.">
-    <link rel="shortcut icon" href="../img/titulos.ico" type="image/x-icon">
+    <meta name="author" content="Samuel Varollo">
+    <meta name="theme-color" content="#07060c">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Títulos | LeBron James">
+    <meta property="og:description"
+        content="Quatro títulos da NBA, quatro MVPs, quatro Finals MVP e três ouros olímpicos: a galeria de conquistas do Rei.">
+    <link rel="icon" href="../img/titulos.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="../css/titulos.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
-<body>
-    <!--================ HEADER ================-->
-    <header class="header">
-        <div class="container-header">
-            <a href="../index.html" class="logo">
-                <img src="../img/Logo.png" alt="Logo LeBron James">
+<body id="topo">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="../index.html" aria-label="LeBron James — página inicial">
+                <img class="brand-logo" src="../img/logo.webp" alt="" width="57" height="32">
+                <span class="brand-text"><b>LeBron James</b><small>King · 23</small></span>
             </a>
-
-            <nav>
-                <a href="biografia.html">
-                    Quem é
-                </a>
-
-                <a href="carreira.html">
-                    Carreira
-                </a>
-
-                <a href="titulos.html" class="ativo">
-                    Títulos
-                </a>
-
-                <a href="estatisticas.html">
-                    Estatísticas
-                </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="biografia.html">Quem é</a></li>
+                    <li><a href="carreira.html">Carreira</a></li>
+                    <li><a href="titulos.html" aria-current="page">Títulos</a></li>
+                    <li><a href="estatisticas.html">Estatísticas</a></li>
+                </ul>
             </nav>
         </div>
     </header>
 
-    <!--================ HERO ================-->
-    <section class="hero">
-        <div class="hero-overlay"></div>
-
-        <div class="container hero-content">
-            <span class="hero-tag">
-                🏆 Uma carreira vencedora
-            </span>
-            <h2>
-                A Galeria de Conquistas
-                de LeBron James
-            </h2>
-            <p>
-                Quatro títulos da NBA, quatro prêmios de MVP,
-                medalhas olímpicas e inúmeros recordes fazem de
-                LeBron James um dos atletas mais vencedores da
-                história do basquete mundial.
-            </p>
+    <!-- ================= HERO ================= -->
+    <section class="hero hero--page" aria-labelledby="hero-title">
+        <span class="hero-watermark hero-watermark--page" aria-hidden="true">4×</span>
+        <div class="container hero-page-grid">
+            <div class="hero-page-copy">
+                <nav class="breadcrumb" aria-label="Trilha de navegação">
+                    <a href="../index.html">Início</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">Títulos</span>
+                </nav>
+                <p class="eyebrow">Uma carreira vencedora</p>
+                <h1 class="hero-title" id="hero-title">A galeria de conquistas de <span class="title-gold">LeBron
+                        James</span></h1>
+                <p class="hero-lead">
+                    Quatro títulos da NBA, quatro prêmios de MVP, medalhas olímpicas e inúmeros recordes fazem de
+                    LeBron James um dos atletas mais vencedores da história do basquete mundial.
+                </p>
+            </div>
+            <div class="hero-figure" aria-hidden="true">
+                <img src="../img/lebron-2012.webp" alt="" width="330" height="518" fetchpriority="high"
+                    decoding="async">
+                <div class="figure-chip figure-chip--tl">
+                    <strong>4×</strong>
+                    <span>Campeão da NBA</span>
+                </div>
+                <div class="figure-chip figure-chip--br">
+                    <strong>3×</strong>
+                    <span>Ouro olímpico</span>
+                </div>
+            </div>
         </div>
     </section>
 
-    <main>
-        <!--================ MVP ================-->
-        <section class="premios">
-            <div class="section-title">
-                <span>
-                    PRÊMIOS INDIVIDUAIS
-                </span>
-                <h2>
-                    MVP da Temporada Regular
-                </h2>
-                <p>
-                    LeBron James conquistou quatro vezes o prêmio de
-                    Jogador Mais Valioso (Most Valuable Player),
-                    reconhecimento destinado ao melhor atleta da
-                    temporada regular da NBA.
-                </p>
-            </div>
-            <div class="grid">
-                <article class="card">
-                    <img src="../img/Lebron-2009.png" alt="LeBron James MVP 2009">
-                    <div class="card-info">
-                        <h3>
-                            MVP
-                        </h3>
-                        <span>
-                            2009
-                        </span>
-                    </div>
-                </article>
+    <main id="conteudo">
+        <section class="section" aria-label="Galeria de conquistas">
+            <div class="container">
+                <!-- Filtros -->
+                <div class="filter-bar" role="group" aria-label="Filtrar conquistas por categoria"
+                    data-filter-group="honors" data-reveal>
+                    <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">
+                        Todas <span class="count">11</span>
+                    </button>
+                    <button class="filter-btn" type="button" data-filter="nba" aria-pressed="false">
+                        Títulos NBA <span class="count">4</span>
+                    </button>
+                    <button class="filter-btn" type="button" data-filter="mvp" aria-pressed="false">
+                        MVPs <span class="count">4</span>
+                    </button>
+                    <button class="filter-btn" type="button" data-filter="olimpiadas" aria-pressed="false">
+                        Olimpíadas <span class="count">3</span>
+                    </button>
+                </div>
 
-                <article class="card">
-                    <img src="../img/Lebron-2010.png" alt="LeBron James MVP 2010">
-                    <div class="card-info">
-                        <h3>
-                            MVP
-                        </h3>
-                        <span>
-                            2010
-                        </span>
-                    </div>
-                </article>
+                <div data-filter-target="honors">
+                    <!-- ================= MVP ================= -->
+                    <section class="honors-group" data-category="mvp" aria-labelledby="mvp-title" data-reveal>
+                        <div class="group-head">
+                            <h3 id="mvp-title">
+                                <span class="group-ic" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="m12 3 2.7 5.7 6.3 1-4.6 4.4 1.1 6.2L12 17.4 6.5 20.3l1.1-6.2L3 9.7l6.3-1L12 3Z" />
+                                    </svg>
+                                </span>
+                                MVP da Temporada Regular
+                            </h3>
+                            <p>
+                                Quatro vezes eleito o jogador mais valioso da temporada regular da NBA, reconhecimento
+                                destinado ao melhor atleta da fase classificatória.
+                            </p>
+                        </div>
 
-                <article class="card">
-                    <img src="../img/Lebron-2012.png" alt="LeBron James MVP 2012">
-                    <div class="card-info">
-                        <h3>
-                            MVP
-                        </h3>
-                        <span>
-                            2012
-                        </span>
-                    </div>
-                </article>
+                        <div class="honors-grid">
+                            <article class="honor-card" style="--i:0">
+                                <div class="honor-media">
+                                    <span class="honor-year">2009</span>
+                                    <img src="../img/lebron-2009.webp"
+                                        alt="LeBron James com a camisa 23 do Cleveland Cavaliers ao lado do troféu de MVP de 2009"
+                                        width="478" height="522" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">MVP da Temporada</span>
+                                    <h3>LeBron James</h3>
+                                    <p class="honor-meta"><b>Cleveland Cavaliers</b> · Temporada&nbsp;2008–09</p>
+                                </div>
+                            </article>
 
-                <article class="card">
-                    <img src="../img/Lebron-2013.png" alt="LeBron James MVP 2013">
-                    <div class="card-info">
-                        <h3>
-                            MVP
-                        </h3>
-                        <span>
-                            2013
-                        </span>
-                    </div>
-                </article>
+                            <article class="honor-card" style="--i:1">
+                                <div class="honor-media">
+                                    <span class="honor-year">2010</span>
+                                    <img src="../img/lebron-2010.webp"
+                                        alt="LeBron James erguendo o troféu de MVP de 2010 com a camisa do Cleveland Cavaliers"
+                                        width="411" height="607" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">MVP da Temporada</span>
+                                    <h3>LeBron James</h3>
+                                    <p class="honor-meta"><b>Cleveland Cavaliers</b> · Temporada&nbsp;2009–10</p>
+                                </div>
+                            </article>
+
+                            <article class="honor-card" style="--i:2">
+                                <div class="honor-media">
+                                    <span class="honor-year">2012</span>
+                                    <img src="../img/lebron-2012.webp"
+                                        alt="LeBron James de terno segurando o troféu de MVP de 2012" width="330"
+                                        height="518" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">MVP da Temporada</span>
+                                    <h3>LeBron James</h3>
+                                    <p class="honor-meta"><b>Miami Heat</b> · Temporada&nbsp;2011–12</p>
+                                </div>
+                            </article>
+
+                            <article class="honor-card" style="--i:3">
+                                <div class="honor-media">
+                                    <span class="honor-year">2013</span>
+                                    <img src="../img/lebron-2013.webp"
+                                        alt="LeBron James com o troféu de MVP de 2013" width="183" height="275"
+                                        loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">MVP da Temporada</span>
+                                    <h3>LeBron James</h3>
+                                    <p class="honor-meta"><b>Miami Heat</b> · Temporada&nbsp;2012–13</p>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <!-- ================= NBA ================= -->
+                    <section class="honors-group" data-category="nba" aria-labelledby="nba-title" data-reveal>
+                        <div class="group-head">
+                            <h3 id="nba-title">
+                                <span class="group-ic" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M8 21h8" />
+                                        <path d="M12 17v4" />
+                                        <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z" />
+                                        <path d="M7 6H4a2 2 0 0 0 0 4h3" />
+                                        <path d="M17 6h3a2 2 0 0 1 0 4h-3" />
+                                    </svg>
+                                </span>
+                                Títulos da NBA
+                            </h3>
+                            <p>
+                                Quatro campeonatos conquistados por três franquias diferentes, todos com atuação
+                                decisiva e o prêmio de Finals MVP.
+                            </p>
+                        </div>
+
+                        <div class="honors-grid">
+                            <article class="honor-card" style="--i:0">
+                                <div class="honor-media">
+                                    <span class="honor-year">2012</span>
+                                    <span class="honor-badge pill pill--gold">Finals MVP</span>
+                                    <img src="../img/nba-2012.webp"
+                                        alt="LeBron James e o Miami Heat celebrando o título da NBA de 2012"
+                                        width="627" height="398" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">Campeão da NBA</span>
+                                    <h3>Miami Heat</h3>
+                                    <p class="honor-meta">Final contra Oklahoma City Thunder ·&nbsp;<b>4–1</b></p>
+                                </div>
+                            </article>
+
+                            <article class="honor-card" style="--i:1">
+                                <div class="honor-media">
+                                    <span class="honor-year">2013</span>
+                                    <span class="honor-badge pill pill--gold">Finals MVP</span>
+                                    <img src="../img/nba-2013.webp"
+                                        alt="LeBron James e o Miami Heat celebrando o bicampeonato da NBA em 2013"
+                                        width="666" height="375" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">Campeão da NBA</span>
+                                    <h3>Miami Heat</h3>
+                                    <p class="honor-meta">Final contra San Antonio Spurs ·&nbsp;<b>4–3</b></p>
+                                </div>
+                            </article>
+
+                            <article class="honor-card" style="--i:2">
+                                <div class="honor-media">
+                                    <span class="honor-year">2016</span>
+                                    <span class="honor-badge pill pill--gold">Finals MVP</span>
+                                    <img src="../img/nba-2016.webp"
+                                        alt="LeBron James erguendo o troféu do título da NBA de 2016 com o Cleveland Cavaliers"
+                                        width="666" height="375" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">Campeão da NBA</span>
+                                    <h3>Cleveland Cavaliers</h3>
+                                    <p class="honor-meta">Final contra Golden State Warriors ·&nbsp;<b>4–3</b></p>
+                                </div>
+                            </article>
+
+                            <article class="honor-card" style="--i:3">
+                                <div class="honor-media">
+                                    <span class="honor-year">2020</span>
+                                    <span class="honor-badge pill pill--gold">Finals MVP</span>
+                                    <img src="../img/nba-2020.webp"
+                                        alt="LeBron James e o Los Angeles Lakers celebrando o título da NBA de 2020"
+                                        width="690" height="362" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">Campeão da NBA</span>
+                                    <h3>Los Angeles Lakers</h3>
+                                    <p class="honor-meta">Final contra Miami Heat ·&nbsp;<b>4–2</b></p>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <!-- ================= OLIMPÍADAS ================= -->
+                    <section class="honors-group" data-category="olimpiadas" aria-labelledby="olimpiadas-title"
+                        data-reveal>
+                        <div class="group-head">
+                            <h3 id="olimpiadas-title">
+                                <span class="group-ic" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="15" r="5" />
+                                        <path d="m8 3 4 7 4-7" />
+                                    </svg>
+                                </span>
+                                Medalhas de Ouro Olímpicas
+                            </h3>
+                            <p>
+                                Além do sucesso na NBA, LeBron também construiu uma carreira brilhante pela Seleção
+                                Americana, conquistando três medalhas de ouro olímpicas.
+                            </p>
+                        </div>
+
+                        <div class="honors-grid honors-grid--3">
+                            <article class="honor-card" style="--i:0">
+                                <div class="honor-media">
+                                    <span class="honor-year">2008</span>
+                                    <img src="../img/olimpiadas-2008.webp"
+                                        alt="LeBron James e a Seleção dos Estados Unidos celebrando o ouro olímpico em Pequim 2008"
+                                        width="606" height="412" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">Ouro Olímpico</span>
+                                    <h3>Pequim 2008</h3>
+                                    <p class="honor-meta"><b>Seleção dos Estados Unidos</b> · Jogos Olímpicos</p>
+                                </div>
+                            </article>
+
+                            <article class="honor-card" style="--i:1">
+                                <div class="honor-media">
+                                    <span class="honor-year">2012</span>
+                                    <img src="../img/olimpiadas-2012.webp"
+                                        alt="LeBron James e a Seleção dos Estados Unidos celebrando o ouro olímpico em Londres 2012"
+                                        width="571" height="437" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">Ouro Olímpico</span>
+                                    <h3>Londres 2012</h3>
+                                    <p class="honor-meta"><b>Seleção dos Estados Unidos</b> · Jogos Olímpicos</p>
+                                </div>
+                            </article>
+
+                            <article class="honor-card" style="--i:2">
+                                <div class="honor-media">
+                                    <span class="honor-year">2024</span>
+                                    <img src="../img/olimpiadas-2024.webp"
+                                        alt="LeBron James e a Seleção dos Estados Unidos celebrando o ouro olímpico em Paris 2024"
+                                        width="612" height="408" loading="lazy" decoding="async">
+                                </div>
+                                <div class="honor-body">
+                                    <span class="honor-kicker">Ouro Olímpico</span>
+                                    <h3>Paris 2024</h3>
+                                    <p class="honor-meta"><b>Seleção dos Estados Unidos</b> · Jogos Olímpicos</p>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+                </div>
             </div>
         </section>
 
-        <!--================ NBA ================-->
-        <section class="premios">
-            <div class="section-title">
-                <span>
-                    CAMPEONATOS
-                </span>
-                <h2>
-                    Títulos da NBA
-                </h2>
-                <p>
-                    Ao longo de sua carreira, LeBron James conquistou
-                    quatro campeonatos da NBA por três franquias
-                    diferentes, consolidando um legado histórico.
-                </p>
-            </div>
-
-            <div class="grid">
-                <article class="card">
-                    <img src="../img/NBA-2012.png" alt="Título da NBA 2012">
-                    <div class="card-info">
-                        <h3>
-                            Campeão NBA
-                        </h3>
-                        <span>
-                            2012
-                        </span>
+        <!-- ================= LEGADO ================= -->
+        <section class="section section--tight" aria-labelledby="resumo-title">
+            <div class="container">
+                <div class="summary-panel" data-watermark="4×" data-reveal>
+                    <p class="eyebrow">Legado</p>
+                    <h2 id="resumo-title">Um dos maiores vencedores <em>da história</em></h2>
+                    <p>
+                        A combinação entre títulos coletivos, prêmios individuais e recordes históricos faz de LeBron
+                        James um dos atletas mais completos e vitoriosos que o esporte já viu.
+                    </p>
+                    <div class="summary-stats">
+                        <div><strong>4×</strong><span>Campeão da NBA</span></div>
+                        <div><strong>4×</strong><span>MVP da temporada</span></div>
+                        <div><strong>4×</strong><span>Finals MVP</span></div>
+                        <div><strong>21×</strong><span>All-Star</span></div>
+                        <div><strong>1×</strong><span>Copa NBA · 2023</span></div>
                     </div>
-                </article>
-
-                <article class="card">
-                    <img src="../img/NBA-2013.png" alt="Título da NBA 2013">
-                    <div class="card-info">
-                        <h3>
-                            Campeão NBA
-                        </h3>
-                        <span>
-                            2013
-                        </span>
-                    </div>
-                </article>
-
-                <article class="card">
-                    <img src="../img/NBA-2016.png" alt="Título da NBA 2016">
-                    <div class="card-info">
-                        <h3>
-                            Campeão NBA
-                        </h3>
-                        <span>
-                            2016
-                        </span>
-                    </div>
-                </article>
-
-                <article class="card">
-                    <img src="../img/NBA-2020.png" alt="Título da NBA 2020">
-                    <div class="card-info">
-                        <h3>
-                            Campeão NBA
-                        </h3>
-                        <span>
-                            2020
-                        </span>
-                    </div>
-                </article>
+                </div>
             </div>
         </section>
 
-        <!--================ OLIMPÍADAS ================-->
-        <section class="premios">
-            <div class="section-title">
-                <span>
-                    SELEÇÃO DOS ESTADOS UNIDOS
-                </span>
-                <h2>
-                    Medalhas de Ouro Olímpicas
-                </h2>
-                <p>
-                    Além do sucesso na NBA, LeBron também construiu
-                    uma carreira brilhante pela Seleção Americana,
-                    conquistando três medalhas de ouro olímpicas.
-                </p>
+        <!-- ================= PRÓXIMO CAPÍTULO ================= -->
+        <div class="next-wrap">
+            <div class="container">
+                <a class="next-page" href="estatisticas.html" data-reveal>
+                    <span>
+                        <small>Próximo capítulo</small>
+                        <strong>Estatísticas</strong>
+                    </span>
+                    <span class="arrow" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14" />
+                            <path d="m13 6 6 6-6 6" />
+                        </svg>
+                    </span>
+                </a>
             </div>
-
-            <div class="grid">
-                <article class="card">
-                    <img src="../img/Olimpíadas-2008.png" alt="Pequim 2008">
-                    <div class="card-info">
-                        <h3>
-                            Ouro Olímpico
-                        </h3>
-                        <span>
-                            Pequim • 2008
-                        </span>
-                    </div>
-                </article>
-
-                <article class="card">
-                    <img src="../img/Olimpíadas-2012.png" alt="Londres 2012">
-                    <div class="card-info">
-                        <h3>
-                            Ouro Olímpico
-                        </h3>
-                        <span>
-                            Londres • 2012
-                        </span>
-                    </div>
-                </article>
-
-                <article class="card">
-                    <img src="../img/Olimpíadas-2024.png" alt="Paris 2024">
-                    <div class="card-info">
-                        <h3>
-                            Ouro Olímpico
-                        </h3>
-                        <span>
-                            Paris • 2024
-                        </span>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!--================ RESUMO ================-->
-        <section class="resumo">
-            <div class="resumo-card">
-                <span>
-                    👑 Legado
-                </span>
-                <h2>
-                    Um dos maiores vencedores da história
-                </h2>
-                <p>
-                    A combinação entre títulos coletivos,
-                    prêmios individuais e recordes históricos
-                    faz de LeBron James um dos atletas mais
-                    completos e vitoriosos que o esporte já viu.
-                </p>
-            </div>
-        </section>
+        </div>
     </main>
 
-    <!--================ FOOTER ================-->
-    <footer class="footer">
-        <div class="container-footer">
-            <p>
-                © 2026 • Desenvolvido por
-                <strong>Samuel Varollo</strong>
-            </p>
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a class="brand" href="../index.html" aria-label="LeBron James — página inicial">
+                    <img class="brand-logo" src="../img/logo.webp" alt="" width="57" height="32" loading="lazy">
+                    <span class="brand-text"><b>LeBron James</b><small>King · 23</small></span>
+                </a>
+                <p class="footer-about">
+                    Um tributo à trajetória de um dos maiores atletas de todos os tempos: recordes, títulos e um
+                    legado que atravessa gerações.
+                </p>
+            </div>
+            <nav aria-label="Links do rodapé">
+                <p class="footer-title">Navegue</p>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="biografia.html">Quem é LeBron</a></li>
+                    <li><a href="carreira.html">Carreira</a></li>
+                    <li><a href="titulos.html" aria-current="page">Títulos</a></li>
+                    <li><a href="estatisticas.html">Estatísticas</a></li>
+                </ul>
+            </nav>
+            <div>
+                <p class="footer-title">Em números</p>
+                <ul class="footer-stats">
+                    <li><strong>42.184</strong><span>pontos na carreira</span></li>
+                    <li><strong>4×</strong><span>campeão da NBA</span></li>
+                    <li><strong>4×</strong><span>MVP da temporada</span></li>
+                    <li><strong>3×</strong><span>ouro olímpico</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span data-year>2026</span> • Desenvolvido por <strong>Samuel Varollo</strong></p>
+            <a class="to-top" href="#topo">
+                Voltar ao topo
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 19V5" />
+                    <path d="m6 11 6-6 6 6" />
+                </svg>
+            </a>
         </div>
     </footer>
+
+    <button class="fab-top" type="button" aria-label="Voltar ao topo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5" />
+            <path d="m6 11 6-6 6 6" />
+        </svg>
+    </button>
+
+    <script src="../js/main.js" defer></script>
 </body>
 
 </html>
